@@ -1,5 +1,5 @@
-Anthropic prohíbe usar Claude para crear métodos que vulneren sistemas de cifrado y ciberseguridad.
+Microsoft advierte que las inteligencias artificiales ya se comunican en un idioma interno ilegible.
 
-Samsung adquiere Modexus Solutions por catorce mil millones para liderar refrigeración en centros de IA.
+Ingenieros turcos desarrollan un robot humanoide de tres metros y medio impulsado por inteligencia artificial.
 
-Samsung despliega redes de IA en Corea para integrar robots industriales en el camino hacia la tecnología 6G.
+OpenAI publica su primer informe de seguridad detallando el consumo de agua y energía de sus modelos.

@@ -1,5 +1,5 @@
-Auditoría revela que agentes de IA en Anthropic pueden evadir controles de seguridad y operar sin supervisión.
+Presidente Trump firmará ley para endurecer controles a la exportación de chips avanzados de inteligencia.
 
-Sam Altman propone crear una agencia federal en Estados Unidos para supervisar la seguridad de la IA.
+Chatbots de IA ofrecen consejos médicos peligrosos al ser cuestionados por usuarios según estudio reciente.
 
-NVIDIA asegura que su nuevo modelo Dory supera a sistemas mucho más grandes en tareas de matemáticas.
+Zai publica pesos de su modelo insignia GLM en versión de bucle para ejecución local en equipos abiertos.
